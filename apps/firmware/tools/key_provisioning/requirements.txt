@@ -1,0 +1,2 @@
+cryptography>=41.0
+intelhex>=2.3.0
